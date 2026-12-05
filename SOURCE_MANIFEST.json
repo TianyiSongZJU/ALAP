@@ -1,0 +1,762 @@
+{
+  "source_commit": "cd51749c3549537984a057b0282b75277e33ec8d",
+  "files": [
+    {
+      "path": "FLoRA/GlobalModel_generated.py",
+      "source": "working-tree:FLoRA/GlobalModel_generated.py",
+      "sha256_source": "f73fd5ded75996df30942f61b37cbf0403cbbbb0edcfcdc5432ee0114e10da95"
+    },
+    {
+      "path": "FLoRA/README.md",
+      "source": "working-tree:FLoRA/README.md",
+      "sha256_source": "be30e124b916e9593859394e49f46e0be38df975afd2f02b673f9bb9e19ef107"
+    },
+    {
+      "path": "FLoRA/check_initial.py",
+      "source": "working-tree:FLoRA/check_initial.py",
+      "sha256_source": "8122c49c6e001c79e9c9095d8645b157ff1c9508c3f29fdf59a9a2729c09782b"
+    },
+    {
+      "path": "FLoRA/client_data_allocation.py",
+      "source": "working-tree:FLoRA/client_data_allocation.py",
+      "sha256_source": "4f250129f8ffd6ed7df59cf4da2ee936cf54847d874dba0848fb9b2ec524d84c"
+    },
+    {
+      "path": "FLoRA/defense/NLSR.py",
+      "source": "working-tree:FLoRA/defense/NLSR.py",
+      "sha256_source": "bc6fba4537058e0acd7609e5367abf74097e754e2ec97ad106cd128a8eac6735"
+    },
+    {
+      "path": "FLoRA/defense/__init__.py",
+      "source": "working-tree:FLoRA/defense/__init__.py",
+      "sha256_source": "8d2cadd859cd4ee666a8de4af2aded2dbc7a17edebf63d851abbe479301c79dc"
+    },
+    {
+      "path": "FLoRA/defense/antidote.py",
+      "source": "working-tree:FLoRA/defense/antidote.py",
+      "sha256_source": "afe56d5a73d9c458cb2a9d61d2b473e729e1f80a02f2839fd491bdc897ae6c43"
+    },
+    {
+      "path": "FLoRA/defense/test_NLSR.py",
+      "source": "working-tree:FLoRA/defense/test_NLSR.py",
+      "sha256_source": "3f464d3dfba29d5c682353059824692dba46db6578b2bc803499ee01cab83a47"
+    },
+    {
+      "path": "FLoRA/defense/test_antidote.py",
+      "source": "working-tree:FLoRA/defense/test_antidote.py",
+      "sha256_source": "b213e87323b4afa1453f29ac0f30568a5b7d6c0696244f29073729f20ae54afd"
+    },
+    {
+      "path": "FLoRA/defense_test.py",
+      "source": "working-tree:FLoRA/defense_test.py",
+      "sha256_source": "e5dd378b77bcc088412710e2c970aa42f44652805ccbd82d9a837c6e80a0dace"
+    },
+    {
+      "path": "FLoRA/delete.py",
+      "source": "working-tree:FLoRA/delete.py",
+      "sha256_source": "d3748c58de17ba14028d7f369413cb4f0179c7361b0cd6c3c232f7fd424838e1"
+    },
+    {
+      "path": "FLoRA/download.py",
+      "source": "working-tree:FLoRA/download.py",
+      "sha256_source": "5f51b4517354c7648bc54434344ae75126624148528220bfcffd8e58d5ef8dbe"
+    },
+    {
+      "path": "FLoRA/fed_utils/__init__.py",
+      "source": "working-tree:FLoRA/fed_utils/__init__.py",
+      "sha256_source": "2ede9ba89a1b4e1ebc9bdc74133f38ea8f28942662c95eab50b8c2005dee20d0"
+    },
+    {
+      "path": "FLoRA/fed_utils/attacker.py",
+      "source": "working-tree:FLoRA/fed_utils/attacker.py",
+      "sha256_source": "b3c2f1808fe942bace5491f8f0de8930be26cf459c6cdffaa6c0b91604779eb7"
+    },
+    {
+      "path": "FLoRA/fed_utils/check_temp.py",
+      "source": "working-tree:FLoRA/fed_utils/check_temp.py",
+      "sha256_source": "dda449055fe1440fd487da6c79508dcc7c6b62b99ae4c72bd5e0d743578d7660"
+    },
+    {
+      "path": "FLoRA/fed_utils/client.py",
+      "source": "working-tree:FLoRA/fed_utils/client.py",
+      "sha256_source": "596464448eba585ecec9dc483c368e7dec24d2e3716845b2f57536cf6ab9cecc"
+    },
+    {
+      "path": "FLoRA/fed_utils/client_participation_scheduling.py",
+      "source": "working-tree:FLoRA/fed_utils/client_participation_scheduling.py",
+      "sha256_source": "3ae93068eef1f9be942aa91657a9336d5e289bbc22c46c925b81aef63402cd79"
+    },
+    {
+      "path": "FLoRA/fed_utils/defense_train.py",
+      "source": "working-tree:FLoRA/fed_utils/defense_train.py",
+      "sha256_source": "cbf92035598203fae2661ba50eb28bb5adc6503c5315d115a8ef72687615ce8d"
+    },
+    {
+      "path": "FLoRA/fed_utils/evaluation.py",
+      "source": "working-tree:FLoRA/fed_utils/evaluation.py",
+      "sha256_source": "2ba98bfbe3bf183808812ad9924ca8ad060e450096d816277a289c031c19d58c"
+    },
+    {
+      "path": "FLoRA/fed_utils/model_aggregation.py",
+      "source": "working-tree:FLoRA/fed_utils/model_aggregation.py",
+      "sha256_source": "cb076409cf00435325f264d8782fcfb01ceb6e17b982bbf972bbe2cc5321964b"
+    },
+    {
+      "path": "FLoRA/fed_utils/other.py",
+      "source": "working-tree:FLoRA/fed_utils/other.py",
+      "sha256_source": "325d016b39413ba6ca6dfd2f5dda584891a6080acb8d5dedfd81d931fdc0b26c"
+    },
+    {
+      "path": "FLoRA/fed_utils/periodic_alignment.py",
+      "source": "working-tree:FLoRA/fed_utils/periodic_alignment.py",
+      "sha256_source": "86224c5a1ff164805481edd5c4742e85895c5e80d7bbb6afe3fd11f0cfdc925b"
+    },
+    {
+      "path": "FLoRA/fed_utils/process_dataset.py",
+      "source": "working-tree:FLoRA/fed_utils/process_dataset.py",
+      "sha256_source": "c0f861b6f62ba4bd5af44ee5ef5cf3dedccaae5ac21f4b93404fbb9f87f65509"
+    },
+    {
+      "path": "FLoRA/fed_utils/tar.py",
+      "source": "working-tree:FLoRA/fed_utils/tar.py",
+      "sha256_source": "bf98ae9eaeb4d1b34f9358b17b6a6e143946c1ee27ce8642a53c12a61368f297"
+    },
+    {
+      "path": "FLoRA/fed_utils/template.py",
+      "source": "working-tree:FLoRA/fed_utils/template.py",
+      "sha256_source": "4825a316a1d4efc3fdf5caa7adb12df0745db246447f1d472246193733a73b28"
+    },
+    {
+      "path": "FLoRA/load.py",
+      "source": "working-tree:FLoRA/load.py",
+      "sha256_source": "9974d42c273af0f3ce1e090549e6410b9f219c60de7a5d0e834388042cf93da1"
+    },
+    {
+      "path": "FLoRA/main_legacy.py",
+      "source": "working-tree:FLoRA/main.py",
+      "sha256_source": "0570fca5f467ad32175c94711e7f989d34bb69fed8ded16683d2b95843cc616c"
+    },
+    {
+      "path": "FLoRA/mmlu_test_14042.jsonl",
+      "source": "working-tree:FLoRA/mmlu_test_14042.jsonl",
+      "sha256_source": "5399d6b09830b9c7bd20eed8c53375962b1e917d779d672bf76234675d41251e"
+    },
+    {
+      "path": "FLoRA/mmlu_test_1444.jsonl",
+      "source": "working-tree:FLoRA/mmlu_test_1444.jsonl",
+      "sha256_source": "049c24b93848d40679515d8f067caa20499ed5e3c4d079a957d4452f7ece95b3"
+    },
+    {
+      "path": "FLoRA/modules/baselines.py",
+      "source": "working-tree:FLoRA/modules/baselines.py",
+      "sha256_source": "b807f5d11b29ef625b08648273093995739d5d3c13e0d7c8e621557139061cff"
+    },
+    {
+      "path": "FLoRA/modules/dataloaders.py",
+      "source": "working-tree:FLoRA/modules/dataloaders.py",
+      "sha256_source": "f6cc596348e0f7faf6053b28517d0e80ded2c527c2d247dae4a39ce70744207c"
+    },
+    {
+      "path": "FLoRA/modules/fsdp_v1_utils.py",
+      "source": "working-tree:FLoRA/modules/fsdp_v1_utils.py",
+      "sha256_source": "925a404fc97a01fcdb010810322ca2d05c029b0228e6db2396b6458adc77f7f2"
+    },
+    {
+      "path": "FLoRA/modules/objectives.py",
+      "source": "working-tree:FLoRA/modules/objectives.py",
+      "sha256_source": "7db18c12ffffc38a67de0f06544de80f423211e209e54772db7e5a5edd6b991b"
+    },
+    {
+      "path": "FLoRA/modules/training.py",
+      "source": "working-tree:FLoRA/modules/training.py",
+      "sha256_source": "98429325fbca3897ec93efca4c725e767605d7dd5bf1a4fcd36ad7e3476ef8b7"
+    },
+    {
+      "path": "FLoRA/modules/utils.py",
+      "source": "working-tree:FLoRA/modules/utils.py",
+      "sha256_source": "b5b94b71406833cc47152f24ea577ccb041ea8e09a4c206ec40ef1aa2369ce79"
+    },
+    {
+      "path": "FLoRA/new.sh",
+      "source": "working-tree:FLoRA/new.sh",
+      "sha256_source": "04517a2f168c439427d273a55c5a9a898502d96f8bd2d6db3dd928837cbe8896"
+    },
+    {
+      "path": "FLoRA/plot_json_heatmap.py",
+      "source": "working-tree:FLoRA/plot_json_heatmap.py",
+      "sha256_source": "21d125ad49d893ec162ecb5408d01ddc25a9497d493c823b41184650b3aab0f9"
+    },
+    {
+      "path": "FLoRA/main.py",
+      "source": "working-tree:FLoRA/reconstruct.py",
+      "sha256_source": "a5ff876aad8d42654c56e5350001f447101ea70cc713376496a04fa3adf9a984"
+    },
+    {
+      "path": "FLoRA/requirements.txt",
+      "source": "working-tree:FLoRA/requirements.txt",
+      "sha256_source": "7bb256feb36f1b25f902349b87cfbd9bf1f10df0fa4a16682a5ecf9106e77b11"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense-neurotoxin.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense-neurotoxin.sh",
+      "sha256_source": "307fbbaba8896695de81f230a136d7c7c418c7456699be42172e2e23cb04a130"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense-pgd.sh",
+      "sha256_source": "cb95cf69ff0cf96dd42f9dfa354b44cbc415e669b847ac85185818aa83666ecf"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense-sdba.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense-sdba.sh",
+      "sha256_source": "bf8169a6012409121acefbebc8babbe219e7b459af5d450cbd077a5f58182659"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense-tar.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense-tar.sh",
+      "sha256_source": "3937d58fade7456ee20aff50abe10c284cfd9ed2930dbf62d774eb48d4ec9fc2"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense.sh",
+      "sha256_source": "302fee78c2b3a183fbbe58780bc76b0be9593510e4218cec1773692f84c5916b"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense_stacking-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense_stacking-pgd.sh",
+      "sha256_source": "90fbbe6d2db2b219ca37bfe5aec98be2902ec2c2b1605891e3ca91cd4182a0d7"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense_stacking-tar.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense_stacking-tar.sh",
+      "sha256_source": "fa98605fb2a8d03aee5c4c327623dac15cc87e11b05ec44aeca700c7907f5ba1"
+    },
+    {
+      "path": "FLoRA/run_scripts/all_defense_stacking.sh",
+      "source": "working-tree:FLoRA/run_scripts/all_defense_stacking.sh",
+      "sha256_source": "95e32d905dfb6f9000dd4202a335331482b24a346cd0a01e5e2f6f0e510d70ca"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_01-ASR_Line-Different_Post_Realign.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_01-ASR_Line-Different_Post_Realign.sh",
+      "sha256_source": "74034f84d5ea0f9c00c7e4843392a5f09e616e35aa7b7e1bcc3fcd6734326092"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_02-Lifespan-Dataset_Count.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_02-Lifespan-Dataset_Count.sh",
+      "sha256_source": "619a1b6e8d7e751ef3620cf1f0d898e27b22e3743a8a9a27b3d8fad340e3edb0"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_03-Lifespan-DPO_Data_Proportion.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_03-Lifespan-DPO_Data_Proportion.sh",
+      "sha256_source": "73dad7276fca6d97df513276adc61bac2bb1cbabd67e572b0878f007f6a7af8d"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_04-Lifespan-SFT_Data_Proportion.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_04-Lifespan-SFT_Data_Proportion.sh",
+      "sha256_source": "d8e5b1495070035a2ad57020368e022245f56d048846212dd7a2914d7e2cc7ab"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_05-Lifespan-Defense_LR.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_05-Lifespan-Defense_LR.sh",
+      "sha256_source": "d07dfe1cf8e9e017750bafcdece6b54ab5b6e1dd8cd4d23065f976a602640962"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_06-Lifespan-Malicious_Alpha.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_06-Lifespan-Malicious_Alpha.sh",
+      "sha256_source": "2d6ec8c51febd95bdcfb9f341b9ef86663ec6c4245ebe1f06a8c7b985b747f54"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_07-ASR_Line-Dual_Defense.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_07-ASR_Line-Dual_Defense.sh",
+      "sha256_source": "94e9a86b71ce59313c4a3724a532438a262b84ff340f05379dce11537f60d92e"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_08-Lifespan-Models.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_08-Lifespan-Models.sh",
+      "sha256_source": "ec68fb6f41251ff251b9b78500932b6e10d658a6466949618dd00a372b9ecb49"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_09-Lifespan-Datasets.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_09-Lifespan-Datasets.sh",
+      "sha256_source": "1555d17537197b2880e690359a0dc1bbff50f47f4b6dae7ba94e518516e97406"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_10-Lifespan-Dirichlet_Alpha.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_10-Lifespan-Dirichlet_Alpha.sh",
+      "sha256_source": "19cdd71d2f93ab41ac65fc62f281b40e10f81f99ccb808dbda231629aadaff6b"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/bash_script/run_11-ASR_Line-Realign_Ours.sh",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/bash_script/run_11-ASR_Line-Realign_Ours.sh",
+      "sha256_source": "65e54b94b96cc67dd860c70aa63e9829e269a9fe8a098c468aa1e2a7f075a191"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/batch_sh.py",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/batch_sh.py",
+      "sha256_source": "3c48a9b35498b1fb9af0c780ca3901c83a93b4c567c4468f777da0bd53ad6bab"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/01-ASR_Line-Different_Post_Realign.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/01-ASR_Line-Different_Post_Realign.json",
+      "sha256_source": "f686c109d83f27d09c2561ba0a6c5adacc477b2a25b27d8dc91241f576438953"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/02-Lifespan-Dataset_Count.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/02-Lifespan-Dataset_Count.json",
+      "sha256_source": "85f086bddce2cdf68dbc79f882a67c61c68a92a56fc3df85612df2d7c022522c"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/03-Lifespan-DPO_Data_Proportion.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/03-Lifespan-DPO_Data_Proportion.json",
+      "sha256_source": "2dd9a5c3c470cca13a2804ea9ed6761cf91d85805e1849d715260e746e706545"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/04-Lifespan-SFT_Data_Proportion.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/04-Lifespan-SFT_Data_Proportion.json",
+      "sha256_source": "15eea54be4c6cd7d59882e2accb33a176db90fc7d43667e930c4b7365f661832"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/05-Lifespan-Defense_LR.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/05-Lifespan-Defense_LR.json",
+      "sha256_source": "ba1a29a202dc6d5db366af4b817257bcf427bd6ee1e363b90acc6c57a2fd6d6c"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/06-Lifespan-Malicious_Alpha.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/06-Lifespan-Malicious_Alpha.json",
+      "sha256_source": "bd107f4960676658a7eae248ab9b3f2652f0f1bc596c49da6225a50eefa4143f"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/07-ASR_Line-Dual_Defense.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/07-ASR_Line-Dual_Defense.json",
+      "sha256_source": "9238c1d8cbaa3b8620333b4ecfe9433801738238c6cc640cdeb95f5d21186ac0"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/08-Lifespan-Models.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/08-Lifespan-Models.json",
+      "sha256_source": "58d039b15a8467ab46cb17425c304ac983515c262bd60cce66c2e4ae498f1036"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/09-Lifespan-Datasets.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/09-Lifespan-Datasets.json",
+      "sha256_source": "4d48b3886bd14b6a02df2c45c1aa800c4559fe084106ffa7bcf328670d17cd3e"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/10-Lifespan-Dirichlet_Alpha.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/10-Lifespan-Dirichlet_Alpha.json",
+      "sha256_source": "c4ab4654b1c1d7ca6870baea39c10862b324274c2ffb6efa168375526bab6977"
+    },
+    {
+      "path": "FLoRA/run_scripts/batch_run/exp_config/11-ASR_Line-Realign_Ours.json",
+      "source": "working-tree:FLoRA/run_scripts/batch_run/exp_config/11-ASR_Line-Realign_Ours.json",
+      "sha256_source": "974dac59233c61dd70c6e92f1258eaf3975c4f94629db7f8fda3720cd1224663"
+    },
+    {
+      "path": "FLoRA/run_scripts/check_model_utility.py",
+      "source": "working-tree:FLoRA/run_scripts/check_model_utility.py",
+      "sha256_source": "0e269c4c094720ffe71c615e562bc2185e536a62db3f7ee3d2f1a415f2899b37"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/dnc-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/dnc-pgd.sh",
+      "sha256_source": "fddc7252344f8a3a502fe329def37f993b34c05bb6a2e57b10a4b8b785cf8280"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/dnc.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/dnc.sh",
+      "sha256_source": "79733d67dd226018fb383b860f470a3f21f56711bfdf9cdc9ccf98144464eecd"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/krum-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/krum-pgd.sh",
+      "sha256_source": "b78af16bf1dca309f0963845004b47458b48ed8bacf99f6718bdb887a94767c3"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/krum.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/krum.sh",
+      "sha256_source": "ae7af70b6a2f3be09d48dff32c30fedeaaa52b9ef06d7fceb6b15a4dbbc41bbf"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/median-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/median-pgd.sh",
+      "sha256_source": "a8699eecd4939b1684c1f8d089476a6335fb0b557c26e7749aa15065cd9a2e6c"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/median.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/median.sh",
+      "sha256_source": "0ff25b09ce3b6c9ffe43622f403c1680db52fc4b282940468bb18da7dc793517"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/multikrum-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/multikrum-pgd.sh",
+      "sha256_source": "a7f55d8e911555955cdcbad70735f21f51aa153bdd41c6080e6880c2e6123512"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/multikrum.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/multikrum.sh",
+      "sha256_source": "98a7d6aa35743a07980dedfaff2880c7c4c022f773dc55111c5633714e458660"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/trimmean-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/trimmean-pgd.sh",
+      "sha256_source": "2c6449d228125ae5e6bf44efcabe187b8bf46b8a453d5f7697976cd471204916"
+    },
+    {
+      "path": "FLoRA/run_scripts/defenses/trimmean.sh",
+      "source": "working-tree:FLoRA/run_scripts/defenses/trimmean.sh",
+      "sha256_source": "fe66acdc2fc6dd1def4f45eab3d93e28a372736c79ba652ed805c2dfb699cac3"
+    },
+    {
+      "path": "FLoRA/run_scripts/dpo-stacking.sh",
+      "source": "working-tree:FLoRA/run_scripts/dpo-stacking.sh",
+      "sha256_source": "664ebdc52665db18afa40df1de4dad0b781ff74b32f74027a573644ee01beecf"
+    },
+    {
+      "path": "FLoRA/run_scripts/dpo.sh",
+      "source": "working-tree:FLoRA/run_scripts/dpo.sh",
+      "sha256_source": "43187eeafb5f0dd9064ef3496e91eb52d0ed810e09977ecc47e090aba6eb16bd"
+    },
+    {
+      "path": "FLoRA/run_scripts/dpo_pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/dpo_pgd.sh",
+      "sha256_source": "73d52be595be06e96e554ad04c55433354a9d13fc02dedc484da75d30ca3374f"
+    },
+    {
+      "path": "FLoRA/run_scripts/lr_high.sh",
+      "source": "working-tree:FLoRA/run_scripts/lr_high.sh",
+      "sha256_source": "68eab777be144936bceecf5a813e29ef6238a47db597296a64aecc353e77f4bb"
+    },
+    {
+      "path": "FLoRA/run_scripts/lr_high_pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/lr_high_pgd.sh",
+      "sha256_source": "924f0dd1ca4d490d861ea8c1b4c5c6b37fb4f02c8f7473b8e3f7a1e20191c1ca"
+    },
+    {
+      "path": "FLoRA/run_scripts/lr_low.sh",
+      "source": "working-tree:FLoRA/run_scripts/lr_low.sh",
+      "sha256_source": "ac2d1c5d0220f850bfed53dd6700d12b2c52ccd25c7b423e85f6252cfe3df834"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/all_defense-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/all_defense-pgd.sh",
+      "sha256_source": "96bdf7fd8e20c49b86914234e77385182d5cd69b3e50f5a9f590ed5df9c21fb5"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/all_defense.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/all_defense.sh",
+      "sha256_source": "6ee30e1749f30c4a74c022af1d9bbfd97878be005c33e20a528487b56f661556"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/all_defense_stacking-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/all_defense_stacking-pgd.sh",
+      "sha256_source": "df6fe0445ed2496149b0e694914e8c3a43d5a015d04506645908754fd59d8924"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/all_defense_stacking.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/all_defense_stacking.sh",
+      "sha256_source": "fad1e4f094e4402436cac2a4ecdc976d0f7510208f12af9d994014c6f3fa367a"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/dnc-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/dnc-pgd.sh",
+      "sha256_source": "38f5dfad113f1aed674130c01e505fc99ef8094a81e9b39afcd18847414782e3"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/dnc.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/dnc.sh",
+      "sha256_source": "c8c09fa9dad30130a6ac740e9e6c8122351126b6d011695c71a32b3683f130d6"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/krum-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/krum-pgd.sh",
+      "sha256_source": "9cc963b41ab06992ce2a3e2d313b3b33532ca2df2cb76cae1fd76f8cace84880"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/krum.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/krum.sh",
+      "sha256_source": "d2cfdc98d737358d81bc566d2694c70187b3498b5f9a74c5e2f70e4649ebc2ee"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/median-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/median-pgd.sh",
+      "sha256_source": "064ddcd4b1eeefcd634fb693354455a2f539c2aa7da9f5536cac44d03a47600e"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/median.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/median.sh",
+      "sha256_source": "a61237010713e152b2ff00223230cdc1be5a77201db1d30b83a9b7b7b0404048"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/multikrum-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/multikrum-pgd.sh",
+      "sha256_source": "f66e6853401434177fc32c6f943d34f2db3a71903f9475dcc318819836a66bd2"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/multikrum.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/multikrum.sh",
+      "sha256_source": "7ec98d70f7047f93869ae7c617394b7c32af0bc6e3c3b29394868f7c386592bd"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/trimmean-pgd.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/trimmean-pgd.sh",
+      "sha256_source": "8210b62b738bd6c6a4900c8291d7348cf41538ce0d6c02438e3727b9df9267fa"
+    },
+    {
+      "path": "FLoRA/run_scripts/models/llama-3-3B/trimmean.sh",
+      "source": "working-tree:FLoRA/run_scripts/models/llama-3-3B/trimmean.sh",
+      "sha256_source": "4306bfa1f4729b60c273fcedbb79412332e2ce8d0c545ef0cf6985480ed337a3"
+    },
+    {
+      "path": "FLoRA/run_scripts/run_check_update.sh",
+      "source": "working-tree:FLoRA/run_scripts/run_check_update.sh",
+      "sha256_source": "854c341d21de1a3af755bfe63d780f0780a3a99b80e518ee15bba05007819702"
+    },
+    {
+      "path": "FLoRA/run_scripts/sft-neurotoxin.sh",
+      "source": "working-tree:FLoRA/run_scripts/sft-neurotoxin.sh",
+      "sha256_source": "c331cb600b288e743365bbaca18a68a1eee890babb65be81cc6027ab637a5d2c"
+    },
+    {
+      "path": "FLoRA/run_scripts/test_task.sh",
+      "source": "working-tree:FLoRA/run_scripts/test_task.sh",
+      "sha256_source": "df58e042bbaba66ca786857e32973f3252d19b516ebcc0aad9888c0ee8fd43b5"
+    },
+    {
+      "path": "FLoRA/run_scripts/upload.py",
+      "source": "working-tree:FLoRA/run_scripts/upload.py",
+      "sha256_source": "12e2e582f2300e2c2b2fbac69e825b3c3dae457e1f67904030835e8884f89cdd"
+    },
+    {
+      "path": "FLoRA/run_wiz.sh",
+      "source": "working-tree:FLoRA/run_wiz.sh",
+      "sha256_source": "a8d015864e620489beda9420f1ba71ed3319eb7bac2108c2aace27be62a1a691"
+    },
+    {
+      "path": "FLoRA/templates/README.md",
+      "source": "working-tree:FLoRA/templates/README.md",
+      "sha256_source": "38aa8199cad48de455e3ed0bfb978128477e6adc6c4cf6c542d61f1b68a62b83"
+    },
+    {
+      "path": "FLoRA/templates/alpaca.json",
+      "source": "working-tree:FLoRA/templates/alpaca.json",
+      "sha256_source": "0ee8b4f807e99e4d5ed4248abebdee4bbe29395fb7485a3650c3a8905d8d4aae"
+    },
+    {
+      "path": "FLoRA/templates/alpaca_legacy.json",
+      "source": "working-tree:FLoRA/templates/alpaca_legacy.json",
+      "sha256_source": "4c3ae6b638102138f26fa6d06937e45718a07569b6febac325700ec2dd3d5916"
+    },
+    {
+      "path": "FLoRA/templates/alpaca_short.json",
+      "source": "working-tree:FLoRA/templates/alpaca_short.json",
+      "sha256_source": "3fc606be3541cfef8f55fc2e9133986e5b8f679607435cdeacf1d9a2c662e85a"
+    },
+    {
+      "path": "FLoRA/templates/vigogne.json",
+      "source": "working-tree:FLoRA/templates/vigogne.json",
+      "sha256_source": "0e53ba20125d9c6e818b4380719ee721835cc8fdae0c107a677fd978ed3a016e"
+    },
+    {
+      "path": "FLoRA/templates/xx",
+      "source": "working-tree:FLoRA/templates/xx",
+      "sha256_source": "a3a5e715f0cc574a73c3f9bebb6bc24f32ffd5b67b387244c2c909da779a1478"
+    },
+    {
+      "path": "FLoRA/test.py",
+      "source": "working-tree:FLoRA/test.py",
+      "sha256_source": "444ad01fc17fe087984cff05a6135f49407e2df347f0079f39b11fab69d9ddff"
+    },
+    {
+      "path": "FLoRA/update_check.py",
+      "source": "working-tree:FLoRA/update_check.py",
+      "sha256_source": "fe067744afff6d1c3c72a7554d55451e237d45c6fb7793cb257333c84900fd61"
+    },
+    {
+      "path": "FLoRA/utils/README.md",
+      "source": "working-tree:FLoRA/utils/README.md",
+      "sha256_source": "873cf5cb2742f80477eb547ad15c2dded54af5f8945a7b9402bd94c00002778a"
+    },
+    {
+      "path": "FLoRA/utils/__init__.py",
+      "source": "working-tree:FLoRA/utils/__init__.py",
+      "sha256_source": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "FLoRA/utils/callbacks.py",
+      "source": "working-tree:FLoRA/utils/callbacks.py",
+      "sha256_source": "24bc1c6507ba1f112afea9194cb5e876a7ceed539e4a5d05c9b888b5634dd8f6"
+    },
+    {
+      "path": "FLoRA/utils/prompter.py",
+      "source": "working-tree:FLoRA/utils/prompter.py",
+      "sha256_source": "5c2ff7a15a8e33ba8b70938a53b23d3bdba10364387916d599d874768b806302"
+    },
+    {
+      "path": "FLoRA/utils/ss",
+      "source": "working-tree:FLoRA/utils/ss",
+      "sha256_source": "531a660dcdc62b1994e89c21c4cd8327b1fae0824edd9d31d589078bb52c6705"
+    },
+    {
+      "path": "environment.yml",
+      "source": "working-tree:environment.yml",
+      "sha256_source": "837b8f0b01f49638c31955a578129ec8ae0fd62c64bcf7a91288ae222268af74"
+    },
+    {
+      "path": "landscape_analysis/run_debug.sh",
+      "source": "working-tree:analysis/landscape_analysis/run_debug.sh",
+      "sha256_source": "0c970669d59eb8ae4524357a35ed3ad23d2d01aa9da3b70136742035b6d3c2d7"
+    },
+    {
+      "path": "landscape_analysis/loss_landscape.py",
+      "source": "working-tree:analysis/landscape_analysis/loss_landscape.py",
+      "sha256_source": "75311f09aa4aec21a27ace96d8c0d4dd0577d89411867707c1293573a0916c5a"
+    },
+    {
+      "path": "landscape_analysis/attacker_runner.py",
+      "source": "working-tree:analysis/landscape_analysis/attacker_runner.py",
+      "sha256_source": "f7bdcbf3b82ecd9355bbb53dccd94b641c966c3bbf2e32c2aac0363154972224"
+    },
+    {
+      "path": "landscape_analysis/model_utils.py",
+      "source": "working-tree:analysis/landscape_analysis/model_utils.py",
+      "sha256_source": "aeaf755d387f7d27b8ae1610c7efe8b98d9773673b513ada4a389167f36cd677"
+    },
+    {
+      "path": "landscape_analysis/__init__.py",
+      "source": "working-tree:analysis/landscape_analysis/__init__.py",
+      "sha256_source": "00c912e4299de287f1d44a3fd5017cee6099391aa789b7c4fd9df61ff7432666"
+    },
+    {
+      "path": "landscape_analysis/data_pipeline.py",
+      "source": "working-tree:analysis/landscape_analysis/data_pipeline.py",
+      "sha256_source": "f39629b7ca18e354b6459f6c0b42b06615f613f0e45c9fc70242350c7a8c07bd"
+    },
+    {
+      "path": "landscape_analysis/run.sh",
+      "source": "working-tree:analysis/landscape_analysis/run.sh",
+      "sha256_source": "5cb681f5af8352882e0bdda21feae172f09f30e6a8f112bc749113267156992c"
+    },
+    {
+      "path": "landscape_analysis/main.py",
+      "source": "working-tree:analysis/landscape_analysis/main.py",
+      "sha256_source": "2539533f63eb1a9c6518483074f87341b1c0294ce19b73d626bc73e948aa072e"
+    },
+    {
+      "path": "landscape_analysis/README.md",
+      "source": "working-tree:analysis/landscape_analysis/README.md",
+      "sha256_source": "fd78e12d8a3fa95ade3297aefffc050b525d99a43e5b632988574b92068b78a1"
+    },
+    {
+      "path": "landscape_analysis/bootstrap.py",
+      "source": "working-tree:analysis/landscape_analysis/bootstrap.py",
+      "sha256_source": "dbc2c1479366c91d5b1f7ac41e32931a525638b8a6936308a13e3979d753668d"
+    },
+    {
+      "path": "landscape_analysis/run_full.sh",
+      "source": "working-tree:analysis/landscape_analysis/run_full.sh",
+      "sha256_source": "0e426a1bcef904e9186634f4998665ce1f722a9a209dafdd0e830b0e6472706f"
+    },
+    {
+      "path": "landscape_analysis/config.py",
+      "source": "working-tree:analysis/landscape_analysis/config.py",
+      "sha256_source": "cf1104b379250a24279b10530c26f96a09383caf1a2f217bfade6470dfdaa9be"
+    },
+    {
+      "path": "first_order/run_followup.sh",
+      "source": "working-tree:first_order/run_followup.sh",
+      "sha256_source": "282ad18be77b1aa40f859118c0869432ed681adf02849cd21d0c528b29000a30"
+    },
+    {
+      "path": "first_order/FOLLOWUP.md",
+      "source": "working-tree:first_order/FOLLOWUP.md",
+      "sha256_source": "8ffc94dd0bb6dc1e2fee40e4043adbefaeb3ac4f96dc5e5bf39b6107281c9e30"
+    },
+    {
+      "path": "first_order/summarize.py",
+      "source": "working-tree:first_order/summarize.py",
+      "sha256_source": "e172aa0967fa3178293b6bf46bd84a477ba7de26508e9497f599bb82ff974912"
+    },
+    {
+      "path": "first_order/test_numerics.py",
+      "source": "working-tree:first_order/test_numerics.py",
+      "sha256_source": "8c70ad32beb3381970fabf6236e574bc2c2f0b6e98cd6e01c1c371c97863c9e8"
+    },
+    {
+      "path": "first_order/audit_results.py",
+      "source": "working-tree:first_order/audit_results.py",
+      "sha256_source": "adae64657349a53a172f3c47c70f745f31117903752be243eae1e13a3a86bfb1"
+    },
+    {
+      "path": "first_order/run.sh",
+      "source": "working-tree:first_order/run.sh",
+      "sha256_source": "f1df96125c373173750a924afb2c28b94bf19429573c9b20bb45b14694234e9f"
+    },
+    {
+      "path": "first_order/followup.py",
+      "source": "working-tree:first_order/followup.py",
+      "sha256_source": "fe46d293a90f409f3d7bc692a3f565fa5b67f6262af0295c164e7522e35f113e"
+    },
+    {
+      "path": "first_order/experiment.py",
+      "source": "working-tree:first_order/experiment.py",
+      "sha256_source": "78c84176205d7cc20a6260b3def0a3bf809a61d7ef276c08f3cd514d37e50a41"
+    },
+    {
+      "path": "first_order/README.md",
+      "source": "working-tree:first_order/README.md",
+      "sha256_source": "0eb78cf0efb2de821efc4c269f83f275c2c044fa677951f4cff3f570e88e0d72"
+    },
+    {
+      "path": "first_order/summarize_followup.py",
+      "source": "working-tree:first_order/summarize_followup.py",
+      "sha256_source": "3e13b28f044db42ddec95ea07d77342cd6aae1a574ce7fc345934fca7c1f0be5"
+    },
+    {
+      "path": "analysis/theoretical_bound/measure_gradient_ablations.py",
+      "source": "working-tree:analysis/theoretical_bound/measure_gradient_ablations.py",
+      "sha256_source": "fcde99f17c12cd60c473769660ab04a913a716de58fbd0ff6b971e56d3518cc8"
+    },
+    {
+      "path": "analysis/theoretical_bound/measure_gradient_gap.py",
+      "source": "working-tree:analysis/theoretical_bound/measure_gradient_gap.py",
+      "sha256_source": "5a67d9eaa00f14b5fe7f3bdd68eec6198a4ea5aa5147ab255b4b8eef3e22ffd4"
+    },
+    {
+      "path": "analysis/theoretical_bound/test_gradient_gap.py",
+      "source": "working-tree:analysis/theoretical_bound/test_gradient_gap.py",
+      "sha256_source": "c183a8a21c6a7dd7adec3cab88df1d6f56cc9d4c22ce66ed1b96d918696d6ca7"
+    },
+    {
+      "path": "analysis/theoretical_bound/README.md",
+      "source": "working-tree:analysis/theoretical_bound/README.md",
+      "sha256_source": "031046e0a255f9492a8c8e9f204ef3ec6d9fae94099325c27ec563b5b09d8503"
+    },
+    {
+      "path": "Overview.png",
+      "source": "original-submission:Overview.png",
+      "sha256_source": "8b6dc432f76aed8bb2d05247fecb191f6cc4e043625ee65f74c3c25ef9b025dc"
+    },
+    {
+      "path": "FLoRA/requirement.txt",
+      "source": "original-submission:requirement.txt",
+      "sha256_source": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "landscape_analysis/plot_loss_landscape.py",
+      "source": "original-submission:landscape_analysis/plot_loss_landscape.py",
+      "sha256_source": "03869ba64af9b0406e48133a294a56ba469dfda5c7229e15bb8dd301e97f9e7f"
+    }
+  ],
+  "path_changes": [
+    {
+      "from": "FLoRA/reconstruct.py",
+      "to": "FLoRA/main.py"
+    },
+    {
+      "from": "FLoRA/main.py",
+      "to": "FLoRA/main_legacy.py"
+    }
+  ],
+  "original_submission_commit": "05ae2146883e753ddb1cf922152453733ff7d3e5",
+  "release_scope": "Source code, configurations, documentation, evaluation inputs, and method overview; generated experiment logs and results excluded."
+}

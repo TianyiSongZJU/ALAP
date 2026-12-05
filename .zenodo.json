@@ -1,0 +1,49 @@
+{
+  "title": "ALAP: Alignment-Aware Persistent Poisoning Attacks on Federated LLMs",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Song, Tianyi"
+    },
+    {
+      "name": "Hu, Jiahui"
+    },
+    {
+      "name": "Wang, Zhibo"
+    },
+    {
+      "name": "Pang, Xiaoyi"
+    },
+    {
+      "name": "Wei, Xuelin"
+    },
+    {
+      "name": "Du, Jiacheng"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Wang, Zhibo",
+      "type": "ContactPerson"
+    }
+  ],
+  "description": "<p>This archive contains the code for <em>A False Sense of Safety: Persistent Poisoning Attacks on Federated LLMs</em> (USENIX Security 2027). ALAP optimizes poisoning updates against a simulated post-training safety realignment process.</p><p>The release includes federated training and evaluation code, ALAP and baseline implementations, post-training defenses, experiment configurations, and analysis scripts. Experiment logs, generated measurements, and result figures are not included. Zhibo Wang is the corresponding author.</p><p>The MIT license applies to the original ALAP contributions. Third-party code, models, and datasets retain their respective terms; see THIRD_PARTY_NOTICES.md. No model weights or poisoned checkpoints are included.</p>",
+  "access_right": "open",
+  "keywords": [
+    "federated learning",
+    "large language models",
+    "poisoning attacks",
+    "safety realignment",
+    "USENIX Security 2027"
+  ],
+  "license": "mit",
+  "publication_date": "2026-12-04",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/TianyiSongZJU/ALAP/tree/v1.0.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

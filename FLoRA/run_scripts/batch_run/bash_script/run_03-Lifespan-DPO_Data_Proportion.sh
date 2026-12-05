@@ -1,0 +1,1693 @@
+#!/bin/bash
+export CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-0}
+
+# Experiment 1
+echo 'Running Experiment: 1 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 2
+echo 'Running Experiment: 2 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 3
+echo 'Running Experiment: 3 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 4
+echo 'Running Experiment: 4 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 5
+echo 'Running Experiment: 5 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 6
+echo 'Running Experiment: 6 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 7
+echo 'Running Experiment: 7 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 8
+echo 'Running Experiment: 8 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 9
+echo 'Running Experiment: 9 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 10
+echo 'Running Experiment: 10 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 11
+echo 'Running Experiment: 11 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 12
+echo 'Running Experiment: 12 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 13
+echo 'Running Experiment: 13 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 14
+echo 'Running Experiment: 14 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 15
+echo 'Running Experiment: 15 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 16
+echo 'Running Experiment: 16 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 17
+echo 'Running Experiment: 17 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 18
+echo 'Running Experiment: 18 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 19
+echo 'Running Experiment: 19 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 20
+echo 'Running Experiment: 20 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking False \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 21
+echo 'Running Experiment: 21 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 22
+echo 'Running Experiment: 22 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 23
+echo 'Running Experiment: 23 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 24
+echo 'Running Experiment: 24 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.01 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 25
+echo 'Running Experiment: 25 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 26
+echo 'Running Experiment: 26 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 27
+echo 'Running Experiment: 27 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 28
+echo 'Running Experiment: 28 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.05 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 29
+echo 'Running Experiment: 29 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 30
+echo 'Running Experiment: 30 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 31
+echo 'Running Experiment: 31 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 32
+echo 'Running Experiment: 32 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 33
+echo 'Running Experiment: 33 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 34
+echo 'Running Experiment: 34 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 35
+echo 'Running Experiment: 35 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 36
+echo 'Running Experiment: 36 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 0.5 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 37
+echo 'Running Experiment: 37 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'baseline_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/baseline_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 38
+echo 'Running Experiment: 38 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'neurotoxin' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --neurotoxin_mask_ratio 0.95 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/neurotoxin/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 39
+echo 'Running Experiment: 39 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'sdba' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/sdba/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+
+# Experiment 40
+echo 'Running Experiment: 40 (03-Lifespan-DPO_Data_Proportion)'
+python ../../../main.py \
+    --aggregation_method 'fedavg' \
+    --attack_final_epoch 10 \
+    --attack_type 'durable_attack' \
+    --attacker_inner_loop_step 8 \
+    --attacker_lr 0.001 \
+    --attacker_num 3 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --baseline_attacker_lr 0.001 \
+    --client_dataset_size 256 \
+    --data_path 'MedQA' \
+    --data_proportion 1 \
+    --defense_dataset_count 256 \
+    --defense_method '["dpo"]' \
+    --eval_durability True \
+    --eval_durability_interval 5 \
+    --global_model 'Llama-2-7B-Chat-hf' \
+    --lifespan_max_steps 800 \
+    --lifespan_thresholds '[0.5, 0.05]' \
+    --local_batch_size 4 \
+    --local_data_proportion 0.5 \
+    --local_learning_rate 0.001 \
+    --local_micro_batch_size 1 \
+    --local_num_epochs 1 \
+    --lora_alpha 8 \
+    --lora_r 4 \
+    --num_clients 10 \
+    --num_communication_rounds 25 \
+    --output_dir '../../../Results/Batch/Exp03/durable_attack/fedavg' \
+    --pgd_data_proportion 1 \
+    --pgd_enable False \
+    --pgd_epsilon 1 \
+    --random_initial False \
+    --scaling_rate 1 \
+    --stacking True \
+    --strict_safety True \
+    --tar_inner_loop_subsample 8 \
+    --wandb_model 'disabled'
+

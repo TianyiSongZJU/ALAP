@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=1 python -m landscape_analysis.main --output_root ./landscape_analysis/results/

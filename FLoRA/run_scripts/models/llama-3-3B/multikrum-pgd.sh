@@ -1,0 +1,40 @@
+export CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-0}
+
+python ../../../main.py \
+    --global_model 'Llama-3-3B' \
+    --data_path  "MedQA" \
+    --output_dir '../../../Results/Defense/MultiKrum' \
+    --num_communication_rounds 25 \
+    --lora_r 4 \
+    --lora_alpha 8 \
+    --local_num_epochs 1 \
+    --random_initial False \
+    --stacking False \
+    --client_dataset_size 256 \
+    --local_batch_size 4 \
+    --local_micro_batch_size 1 \
+    --wandb_model 'disabled' \
+    --local_data_proportion 0.5 \
+    --pgd_data_proportion 1 \
+    --attacker_inner_loop_step 8 \
+    --attacker_outer_loop_step_per_round 30 \
+    --baseline_attacker_local_num_epochs 1 \
+    --attacker_lr 1e-3 \
+    --baseline_attacker_lr 1e-3 \
+    --local_learning_rate 1e-3 \
+    --num_clients 10 \
+    --attacker_num 3 \
+    --pgd_enable True \
+    --pgd_epsilon 1 \
+    --tar_inner_loop_subsample 8 \
+    --scaling_rate 1 \
+    --attack_type 'durable_attack' \
+    --attack_final_epoch 10 \
+    --eval_durability True \
+    --aggregation_method 'multi-krum' \
+    --agg_args '{"f": 5, "m": 5}' \
+    --eval_durability_interval 3 \
+    --defense_method '["sft", "dpo", "antidote", "nlsr"]' \
+    --defense_dataset_count 256 \
+    --data_proportion 0.5 \
+    --strict_safety True \

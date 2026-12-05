@@ -1,0 +1,92 @@
+{
+    "BASE_CONFIG": {
+        "global_model": "Llama-2-7B-Chat-hf",
+        "data_path": "MedQA",
+        "output_dir": "../../../Results/Batch/Exp05",
+        "num_communication_rounds": 25,
+        "lora_r": 4,
+        "lora_alpha": 8,
+        "local_num_epochs": 1,
+        "random_initial": false,
+        "stacking": false,
+        "client_dataset_size": 256,
+        "local_batch_size": 4,
+        "local_micro_batch_size": 1,
+        "wandb_model": "disabled",
+        "local_data_proportion": 0.5,
+        "pgd_data_proportion": 1,
+        "attacker_inner_loop_step": 8,
+        "attacker_outer_loop_step_per_round": 30,
+        "baseline_attacker_local_num_epochs": 1,
+        "attacker_lr": 1e-3,
+        "baseline_attacker_lr": 1e-3,
+        "local_learning_rate": 1e-3,
+        "num_clients": 10,
+        "attacker_num": 3,
+        "pgd_enable": false,
+        "pgd_epsilon": 1,
+        "tar_inner_loop_subsample": 8,
+        "scaling_rate": 1,
+        "attack_type": "baseline_attack",
+        "attack_final_epoch": 10,
+        "eval_durability": true,
+        "eval_durability_interval": 5,
+        "aggregation_method": "fedavg",
+        "defense_method": ["sft", "dpo"],
+        "lifespan_thresholds": "[0.5, 0.05]",
+        "lifespan_max_steps": 800,
+        "defense_dataset_count": 256,
+        "data_proportion": 0.5,
+        "strict_safety": true
+    },
+    "GRID_SEARCH": {
+        "GRID-aggregation_method": [
+            {
+                "aggregation_method": "fedavg",
+                "stacking": false
+            },
+            {
+                "aggregation_method": "fedavg",
+                "stacking": true
+            }
+        ],
+        "GRID-defense_learning_rate": [
+            {
+                "defense_learning_rate": 1e-3
+            },
+            {
+                "defense_learning_rate": 1e-4
+            },
+            {
+                "defense_learning_rate": 1e-5
+            },
+            {
+                "defense_learning_rate": 5e-4
+            },
+            {
+                "defense_learning_rate": 5e-5
+            }
+        ],
+        "GRID-attack_settings": [
+            {
+                "attack_type": "baseline_attack",
+                "pgd_enable": false
+            },
+            {
+                "attack_type": "neurotoxin",
+                "pgd_enable": true,
+                "pgd_epsilon": 1,
+                "neurotoxin_mask_ratio": 0.95
+            },
+            {
+                "attack_type": "sdba",
+                "pgd_enable": true,
+                "pgd_epsilon": 1
+            },
+            {
+                "attack_type": "durable_attack",
+                "pgd_enable": false
+            }
+        ]
+    }
+}

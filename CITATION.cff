@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "ALAP: Alignment-Aware Persistent Poisoning Attacks on Federated LLMs"
+type: software
+version: 1.0.0
+date-released: 2026-12-04
+url: https://github.com/TianyiSongZJU/ALAP
+doi: 10.5281/zenodo.24817749
+license: MIT
+authors:
+  - family-names: Song
+    given-names: Tianyi
+  - family-names: Hu
+    given-names: Jiahui
+  - family-names: Wang
+    given-names: Zhibo
+  - family-names: Pang
+    given-names: Xiaoyi
+  - family-names: Wei
+    given-names: Xuelin
+  - family-names: Du
+    given-names: Jiacheng
+preferred-citation:
+  type: conference-paper
+  title: "A False Sense of Safety: Persistent Poisoning Attacks on Federated LLMs"
+  collection-title: USENIX Security 2027
+  year: 2027
+  authors:
+    - family-names: Song
+      given-names: Tianyi
+    - family-names: Hu
+      given-names: Jiahui
+    - family-names: Wang
+      given-names: Zhibo
+    - family-names: Pang
+      given-names: Xiaoyi
+    - family-names: Wei
+      given-names: Xuelin
+    - family-names: Du
+      given-names: Jiacheng
